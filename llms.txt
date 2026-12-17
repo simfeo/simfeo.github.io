@@ -1,0 +1,17 @@
+# idimus
+
+> Android apps, desktop apps and C++ tools by idimus (GitHub: simfeo).
+
+## Projects
+
+- [7UI](https://simfeo.github.io/7ui.html): 7UI is a free Android home screen launcher with gestures, paged apps, folders, widgets and a side panel. No ads, no tracking, no internet access. Source: https://github.com/simfeo/7UI
+- [Sim Music](https://simfeo.github.io/sim-music.html): Sim Music is a free offline music player for Android that plays your music by folders. Playlists, widget and Android Auto, with no ads and no tracking. Source: https://github.com/simfeo/SimMusic
+- [7Mixer](https://simfeo.github.io/7mixer.html): 7Mixer gives Pixels and other Android phones a volume slider per app, without root. Turn music down and keep navigation loud, even in Android Auto. Source: https://github.com/simfeo/7Mixer
+- [Horologium](https://simfeo.github.io/horologium.html): Horologium is a free offline Android app for sunrise, sunset, Moon phases, calendar and compass anywhere on Earth. No ads, no account, 24 languages. Source: https://github.com/simfeo/Horologium
+- [CoolReader](https://simfeo.github.io/coolreader.html): An unofficial CoolReader build that works on current Android. Books are visible again on Android 11 and later, sorting is fixed, and the APK is free. Source: https://github.com/simfeo/coolreader
+- [PhoneSync](https://simfeo.github.io/phonesync.html): PhoneSync copies only new photos and videos from an Android phone to dated folders on a Windows PC, over USB or Wi-Fi. No cloud, free for personal use. Source: https://github.com/simfeo/PhoneSync
+- [MobilePhotoViewer](https://simfeo.github.io/mobile-photo-viewer.html): View motion photos, HEIC files and 360 degree panoramas from your phone on Windows, macOS and Linux. Play the hidden video clip or save it as a file. Source: https://github.com/simfeo/MobilePhotoViewer
+- [HardwareMonitorCpp](https://simfeo.github.io/hardware-monitor-cpp.html): A C++17 library for CPU, GPU, RAM, disk, network and battery sensors on Windows, macOS and Linux. No third-party dependencies, flat data model. Source: https://github.com/simfeo/HardwareMonitorCpp
+- [C++ Playground](https://simfeo.github.io/cpp-playground.html): A self-hosted C++ playground where Clang runs entirely in the browser through WebAssembly. Threads, exceptions and a debugger, with no server compiler. Source: https://github.com/simfeo/CppPlaygroundSelfHosted
+- [FancyArgumentParser](https://simfeo.github.io/fancy-argument-parser.html): A single-header C++ command-line argument parser in the style of Python argparse. Typed values, validation, auto-generated help, C++11 to C++23, MIT. Source: https://github.com/simfeo/FancyArgumentParser
+- [Blender on Android](https://blenderandroid.github.io/): Unofficial port of Blender for arm64 Android devices with Vulkan. Not affiliated with the Blender Foundation.

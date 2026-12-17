@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>idimus - Android apps, desktop apps and C++ tools</title>
+<meta name="description" content="Android apps, desktop apps and C++ tools by idimus: 7UI, Sim Music, 7Mixer, Horologium, PhoneSync, MobilePhotoViewer and Blender for Android.">
+<link rel="canonical" href="https://simfeo.github.io/">
+<meta property="og:title" content="idimus - Android apps, desktop apps and C++ tools">
+<meta property="og:description" content="A launcher, a music player, a per-app mixer, Blender on a phone, and the C++ tools behind them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simfeo.github.io/">
+<meta name="theme-color" content="#ffc629">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "idimus",
+   "url": "https://simfeo.github.io/"
+  },
+  {
+   "@type": "Person",
+   "name": "idimus",
+   "url": "https://simfeo.github.io/",
+   "sameAs": [
+    "https://github.com/simfeo",
+    "https://play.google.com/store/apps/developer?id=idimus"
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Projects",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "url": "https://simfeo.github.io/7ui.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "url": "https://simfeo.github.io/sim-music.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "url": "https://simfeo.github.io/7mixer.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "url": "https://simfeo.github.io/horologium.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "url": "https://simfeo.github.io/coolreader.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "url": "https://simfeo.github.io/phonesync.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "url": "https://simfeo.github.io/mobile-photo-viewer.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "url": "https://simfeo.github.io/hardware-monitor-cpp.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "url": "https://simfeo.github.io/cpp-playground.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "url": "https://simfeo.github.io/fancy-argument-parser.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to projects</a>
+
+<header class="home">
+  <div class="wrap">
+    <h1>Hi, I'm idimus. I build apps.</h1>
+    <p class="lead">Mostly for Android, some for the desktop, and a few C++ tools for other developers. Tap an icon.</p>
+    <nav aria-label="Projects">
+      <div class="groups">
+        <section class="group g-android" aria-labelledby="g-android">
+          <h2 id="g-android">Android</h2>
+          <ul class="drawer">
+            <li><a href="#blender"><img src="assets/img/icon-blender.svg" alt="" width="112" height="112"><span>Blender</span></a></li>
+            <li><a href="#7ui"><img src="assets/img/icon-7ui.webp" alt="" width="112" height="112"><span>7UI</span></a></li>
+            <li><a href="#sim-music"><img src="assets/img/icon-simmusic.webp" alt="" width="112" height="112"><span>Sim Music</span></a></li>
+            <li><a href="#7mixer"><img src="assets/img/icon-7mixer.svg" alt="" width="112" height="112"><span>7Mixer</span></a></li>
+            <li><a href="#horologium"><img src="assets/img/icon-horologium.webp" alt="" width="112" height="112"><span>Horologium</span></a></li>
+            <li><a href="#coolreader"><img class="pad on-cream" src="assets/img/icon-coolreader.webp" alt="" width="112" height="112"><span>CoolReader</span></a></li>
+          </ul>
+        </section>
+        <section class="group g-desktop" aria-labelledby="g-desktop">
+          <h2 id="g-desktop">Desktop</h2>
+          <ul class="drawer">
+            <li><a href="#phonesync"><img src="assets/img/icon-phonesync.svg" alt="" width="112" height="112"><span>PhoneSync</span></a></li>
+            <li><a href="#photo-viewer"><img class="on-white" src="assets/img/icon-photoviewer.webp" alt="" width="112" height="112"><span>Photo Viewer</span></a></li>
+          </ul>
+        </section>
+        <section class="group g-libraries" aria-labelledby="g-libraries">
+          <h2 id="g-libraries">Libraries and tools</h2>
+          <ul class="drawer">
+            <li><a href="#hardware-monitor"><b class="tile t-hw" aria-hidden="true">hw</b><span>HW Monitor</span></a></li>
+            <li><a href="#cpp-playground"><img src="assets/img/icon-playground.svg" alt="" width="112" height="112"><span>Playground</span></a></li>
+            <li><a href="#argument-parser"><b class="tile t-arg" aria-hidden="true">--</b><span>Arg Parser</span></a></li>
+          </ul>
+        </section>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="blender" class="field blender">
+  <div class="wrap split">
+    <div class="copy">
+      <h2>Blender, running on Android</h2>
+      <p>An unofficial port of the full 3D suite for arm64 phones and tablets with Vulkan. Downloads, device support and progress notes live on their own site.</p>
+      <p class="actions"><a class="btn" href="https://blenderandroid.github.io/">Visit the Blender on Android site</a></p>
+      <p class="note">Not affiliated with the Blender Foundation.</p>
+    </div>
+    <img class="emblem" src="assets/img/icon-blender.svg" alt="" width="420" height="420" loading="lazy">
+  </div>
+</section>
+
+<section id="7ui" class="field sevenui">
+  <div class="wrap split">
+    <div class="copy">
+      <h2>7UI</h2>
+      <p>A home screen launcher for stock Android that runs on gestures. Pages, widgets, folders and a dock, laid out your way.</p>
+      <p>Free, with no ads. It never asks for internet access, so your layout stays on your phone.</p>
+      <p class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.idimus.sevenui">Get 7UI on Google Play</a>
+        <a class="link" href="7ui.html">More about 7UI</a> <a class="link" href="https://github.com/simfeo/7UI">Source on GitHub</a>
+      </p>
+      <p class="note">Android 10 or newer.</p>
+    </div>
+    <div class="phones">
+      <img src="assets/img/7ui-home.webp" alt="7UI home screen with app icons, a search bar and a dock" width="640" height="1280" loading="lazy">
+      <img src="assets/img/7ui-apps.webp" alt="7UI apps screen showing a grid of installed apps" width="640" height="1280" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="sim-music" class="field music">
+  <div class="wrap split flip">
+    <div class="copy">
+      <h2>Sim Music</h2>
+      <p>A player for the songs already on your phone, built around the folders you keep them in. Open a folder, press play.</p>
+      <p>Free, with no ads and no account. It works without internet access.</p>
+      <p class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.idimus.simmusic">Get Sim Music on Google Play</a>
+        <a class="link" href="sim-music.html">More about Sim Music</a> <a class="link" href="https://github.com/simfeo/SimMusic">Source on GitHub</a>
+      </p>
+      <p class="note">Android 10 or newer.</p>
+    </div>
+    <div class="phones">
+      <img src="assets/img/simmusic-folders.webp" alt="Sim Music folder list" width="640" height="1138" loading="lazy">
+      <img src="assets/img/simmusic-player.webp" alt="Sim Music player screen with a track playing" width="640" height="1138" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="7mixer" class="field mixer">
+  <div class="wrap console">
+    <div class="copy">
+      <h2>7Mixer turns the music down and leaves the navigation loud</h2>
+      <p>Per-app volume for Pixels and other phones that have no mixer of their own, including on the Android Auto screen. Speaker, headphones, Bluetooth and car each keep their own levels.</p>
+      <p class="actions">
+        <a class="btn" href="https://github.com/simfeo/7Mixer/releases/latest">Download the 7Mixer APK</a>
+        <a class="link" href="7mixer.html">More about 7Mixer</a> <a class="link" href="https://github.com/simfeo/7Mixer">Setup guide and source</a>
+      </p>
+      <p class="note">Needs the free Shizuku app, which has to be started again after each reboot.</p>
+    </div>
+    <img class="car" src="assets/img/7mixer-car.webp" alt="7Mixer on an Android Auto screen with volume controls for YouTube Music and navigation voice" width="770" height="490" loading="lazy">
+    <img class="handset" src="assets/img/7mixer-phone.webp" alt="7Mixer on a phone with output profiles and app sliders" width="448" height="1000" loading="lazy">
+  </div>
+</section>
+
+<div class="pair">
+  <section id="horologium" class="field horologium">
+    <div class="copy">
+      <h2>Horologium</h2>
+      <p>Sunrise, sunset, Moon phases, a calendar and a compass in one app that works fully offline. No ads, no account, 24 languages.</p>
+      <p class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=sim.horologium.app">Get Horologium on Google Play</a>
+        <a class="link" href="horologium.html">More about Horologium</a> <a class="link" href="https://github.com/simfeo/Horologium">Source on GitHub</a>
+      </p>
+      <p class="note">Android 9 or newer.</p>
+      <img class="art" src="assets/img/icon-horologium.webp" alt="" width="256" height="256" loading="lazy">
+    </div>
+  </section>
+  <section id="coolreader" class="field reader">
+    <div class="copy">
+      <h2>CoolReader, revived</h2>
+      <p>The open source e-book reader by Vadim Lopatin, rebuilt for current Android. My fork makes books visible again on Android 11 and later, and fixes sorting and the screen layout.</p>
+      <p class="actions">
+        <a class="btn" href="https://github.com/simfeo/coolreader/releases/latest">Download the CoolReader APK</a>
+        <a class="link" href="coolreader.html">More about this CoolReader build</a> <a class="link" href="https://github.com/simfeo/coolreader">Source on GitHub</a>
+      </p>
+      <p class="note">Unofficial build. Android 5 or newer.</p>
+    </div>
+    <img class="art" src="assets/img/icon-coolreader.webp" alt="" width="192" height="192" loading="lazy">
+  </section>
+</div>
+
+<div class="pair">
+  <section id="phonesync" class="field sync">
+    <div class="copy">
+      <h2>PhoneSync</h2>
+      <p>Copies only the new photos and videos from your Android phone to a dated folder on your Windows PC, over USB or Wi-Fi. Nothing runs in the background unless you ask.</p>
+      <p class="actions">
+        <a class="btn" href="https://github.com/simfeo/PhoneSync/releases/latest">Download PhoneSync</a>
+        <a class="link" href="phonesync.html">More about PhoneSync</a> <a class="link" href="https://github.com/simfeo/PhoneSync">Source on GitHub</a>
+      </p>
+      <p class="note">Windows, with an Android companion app for Wi-Fi.</p>
+      <img class="art" src="assets/img/icon-phonesync.svg" alt="" width="180" height="180" loading="lazy">
+    </div>
+  </section>
+  <section id="photo-viewer" class="field viewer">
+    <div class="copy">
+      <h2>MobilePhotoViewer</h2>
+      <p>A desktop photo browser that plays the video inside motion photos and opens 360&deg; panoramas as a sphere you can look around in. Reads HEIC too.</p>
+      <p class="actions">
+        <a class="btn" href="https://github.com/simfeo/MobilePhotoViewer/releases/latest">Download MobilePhotoViewer</a>
+        <a class="link" href="mobile-photo-viewer.html">More about MobilePhotoViewer</a> <a class="link" href="https://github.com/simfeo/MobilePhotoViewer">Source on GitHub</a>
+      </p>
+      <p class="note">Windows, macOS and Linux.</p>
+    </div>
+    <img class="art" src="assets/img/icon-photoviewer.webp" alt="" width="640" height="640" loading="lazy">
+  </section>
+</div>
+
+<section class="field dev">
+  <div class="wrap">
+    <h2>For developers</h2>
+    <article id="hardware-monitor" class="lead-tool">
+      <div>
+        <h3>HardwareMonitorCpp</h3>
+        <p>Temperatures, clocks, load and power as one flat list of readings. A C++17 library with no third-party dependencies, plus a terminal monitor and a web dashboard, for Windows, macOS and Linux.</p>
+        <p class="actions"><a class="link" href="hardware-monitor-cpp.html">More about HardwareMonitorCpp</a> <a class="link" href="https://github.com/simfeo/HardwareMonitorCpp">HardwareMonitorCpp on GitHub</a></p>
+        <p class="note">Free for noncommercial use, commercial license available.</p>
+      </div>
+      <img src="assets/img/hardwaremonitor.webp" alt="Terminal monitor listing CPU, GPU, memory, disk and network readings" width="1400" height="642" loading="lazy">
+    </article>
+    <div class="tools">
+      <article id="cpp-playground">
+        <h3>C++ Playground</h3>
+        <p>Clang, the linker and libc++ compiled to WebAssembly, so your code builds and runs entirely in the browser. Host it yourself or try it now.</p>
+        <p class="actions">
+          <a class="link" href="cpp-playground.html">More about C++ Playground</a> <a class="link" href="https://cpp-playground-self-hosted.vercel.app">Try the playground</a>
+          <a class="link" href="https://github.com/simfeo/CppPlaygroundSelfHosted">Playground on GitHub</a>
+        </p>
+      </article>
+      <article id="argument-parser">
+        <h3>FancyArgumentParser</h3>
+        <p>A command-line argument parser in a single C++ header, in the style of Python's argparse. Works from C++11 to C++23.</p>
+        <p class="actions"><a class="link" href="fancy-argument-parser.html">More about FancyArgumentParser</a> <a class="link" href="https://github.com/simfeo/FancyArgumentParser">FancyArgumentParser on GitHub</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="https://github.com/simfeo">GitHub</a> <a href="https://play.google.com/store/apps/developer?id=idimus">Google Play</a> <a href="#">Back to the top</a></p>
+    <p class="legal">Google Play and Android are trademarks of Google LLC. Blender is a trademark of the Blender Foundation.</p>
+  </div>
+</footer>
+</body>
+</html>
