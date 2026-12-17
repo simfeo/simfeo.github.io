@@ -139,7 +139,7 @@
   <div class="wrap split">
     <div class="copy">
       <h2>Blender, running on Android</h2>
-      <p>An unofficial port of the full 3D suite for arm64 phones and tablets with Vulkan. Downloads, device support and progress notes live on their own site. <a href="https://blenderandroid.github.io/">More about Blender on Android</a></p>
+      <p>An unofficial port of the full 3D suite for arm64 phones and tablets with Vulkan. Downloads, device support and progress notes live on their own site. <a href="https://blenderandroid.github.io/" aria-label="More about Blender on Android">More...</a></p>
       <p class="actions"><a class="btn" href="https://blenderandroid.github.io/" aria-label="Blender on Android: Visit the site">Visit the site</a></p>
       <p class="note">Compatibility: Android 12 or newer, arm64, Vulkan. Not affiliated with the Blender Foundation.</p>
     </div>
@@ -152,7 +152,7 @@
     <div class="copy">
       <h2>7UI</h2>
       <p>A home screen launcher for stock Android that runs on gestures. Pages, widgets, folders and a dock, laid out your way.</p>
-      <p>Free, with no ads. It never asks for internet access, so your layout stays on your phone. <a href="7ui.html">More about 7UI</a></p>
+      <p>Free, with no ads. It never asks for internet access, so your layout stays on your phone. <a href="7ui.html" aria-label="More about 7UI">More...</a></p>
       <p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.idimus.sevenui" aria-label="7UI: Google Play">Google Play</a><a class="btn gh" href="https://github.com/simfeo/7UI" aria-label="7UI on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Android 10 or newer.</p>
     </div>
@@ -168,7 +168,7 @@
     <div class="copy">
       <h2>Sim Music</h2>
       <p>A player for the songs already on your phone, built around the folders you keep them in. Open a folder, press play.</p>
-      <p>Free, with no ads and no account. It works without internet access. <a href="sim-music.html">More about Sim Music</a></p>
+      <p>Free, with no ads and no account. It works without internet access. <a href="sim-music.html" aria-label="More about Sim Music">More...</a></p>
       <p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.idimus.simmusic" aria-label="Sim Music: Google Play">Google Play</a><a class="btn gh" href="https://github.com/simfeo/SimMusic" aria-label="Sim Music on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Android 10 or newer.</p>
     </div>
@@ -180,59 +180,77 @@
 </section>
 
 <section id="7mixer" class="field mixer">
-  <div class="wrap console">
+  <div class="wrap split">
     <div class="copy">
       <h2>7Mixer turns the music down and leaves the navigation loud</h2>
-      <p>Per-app volume for Pixels and other phones that have no mixer of their own, including on the Android Auto screen. Speaker, headphones, Bluetooth and car each keep their own levels. <a href="7mixer.html">More about 7Mixer</a></p>
+      <p>Per-app volume for Pixels and other phones that have no mixer of their own, including on the Android Auto screen. Speaker, headphones, Bluetooth and car each keep their own levels. <a href="7mixer.html" aria-label="More about 7Mixer">More...</a></p>
       <p class="actions"><a class="btn" href="https://github.com/simfeo/7Mixer/releases/latest" aria-label="7Mixer: Download APK">Download APK</a><a class="btn gh" href="https://github.com/simfeo/7Mixer" aria-label="7Mixer on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Android 10 or newer. Needs the free Shizuku app, started again after each reboot.</p>
+      <img class="car" src="assets/img/7mixer-car.webp" alt="7Mixer on an Android Auto screen with volume controls for YouTube Music and navigation voice" width="770" height="490" loading="lazy">
     </div>
-    <img class="car" src="assets/img/7mixer-car.webp" alt="7Mixer on an Android Auto screen with volume controls for YouTube Music and navigation voice" width="770" height="490" loading="lazy">
-    <img class="handset" src="assets/img/7mixer-phone.webp" alt="7Mixer on a phone with output profiles and app sliders" width="448" height="1000" loading="lazy">
+    <div class="phones">
+      <img src="assets/img/7mixer-phone.webp" alt="7Mixer on a phone with output profiles and app sliders" width="448" height="1000" loading="lazy">
+      <img src="assets/img/7mixer-overlay.webp" alt="A 7Mixer slider next to the system volume panel" width="448" height="1000" loading="lazy">
+    </div>
   </div>
 </section>
 
-<div class="pair">
-  <section id="horologium" class="field horologium">
+<section id="horologium" class="field horologium">
+  <div class="wrap split flip">
     <div class="copy">
       <h2>Horologium</h2>
-      <p>Sunrise, sunset, Moon phases, a calendar and a compass in one app that works fully offline. No ads, no account, 24 languages. <a href="horologium.html">More about Horologium</a></p>
+      <p>Sunrise, sunset, Moon phases, a calendar and a compass in one app that works fully offline. No ads, no account, 24 languages. <a href="horologium.html" aria-label="More about Horologium">More...</a></p>
       <p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=sim.horologium.app" aria-label="Horologium: Google Play">Google Play</a><a class="btn gh" href="https://github.com/simfeo/Horologium" aria-label="Horologium on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Android 9 or newer.</p>
-      <img class="art" src="assets/img/icon-horologium.webp" alt="" width="256" height="256" loading="lazy">
     </div>
-  </section>
-  <section id="coolreader" class="field reader">
+    <div class="phones">
+      <img src="assets/img/horologium-sun.webp" alt="Horologium showing sunrise, sunset and day length for London" width="640" height="1138" loading="lazy">
+      <img src="assets/img/horologium-compass.webp" alt="Horologium compass with azimuth and air pressure" width="640" height="1138" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="coolreader" class="field reader">
+  <div class="wrap split">
     <div class="copy">
       <h2>CoolReader, revived</h2>
-      <p>The open source e-book reader by Vadim Lopatin, rebuilt for current Android. My fork makes books visible again on Android 11 and later, and fixes sorting and the screen layout. <a href="coolreader.html">More about CoolReader</a></p>
+      <p>The open source e-book reader by Vadim Lopatin, rebuilt for current Android. My fork makes books visible again on Android 11 and later, and fixes sorting and the screen layout. <a href="coolreader.html" aria-label="More about CoolReader">More...</a></p>
       <p class="actions"><a class="btn" href="https://github.com/simfeo/coolreader/releases/latest" aria-label="CoolReader: Download APK">Download APK</a><a class="btn gh" href="https://github.com/simfeo/coolreader" aria-label="CoolReader on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Android 5 or newer. Unofficial build.</p>
     </div>
-    <img class="art" src="assets/img/icon-coolreader.webp" alt="" width="192" height="192" loading="lazy">
-  </section>
-</div>
+    <div class="phones">
+      <img src="assets/img/coolreader-library.webp" alt="CoolReader book list with authors, titles and covers" width="640" height="1280" loading="lazy">
+      <img src="assets/img/coolreader-page.webp" alt="A page of Alice's Adventures in Wonderland in CoolReader" width="640" height="1280" loading="lazy">
+    </div>
+  </div>
+</section>
 
-<div class="pair">
-  <section id="phonesync" class="field sync">
+<section id="phonesync" class="field sync">
+  <div class="wrap split flip">
     <div class="copy">
       <h2>PhoneSync</h2>
-      <p>Copies only the new photos and videos from your Android phone to a dated folder on your Windows PC, over USB or Wi-Fi. Nothing runs in the background unless you ask. <a href="phonesync.html">More about PhoneSync</a></p>
+      <p>Copies only the new photos and videos from your Android phone to a dated folder on your Windows PC, over USB or Wi-Fi. Nothing runs in the background unless you ask. <a href="phonesync.html" aria-label="More about PhoneSync">More...</a></p>
       <p class="actions"><a class="btn" href="https://github.com/simfeo/PhoneSync/releases/latest" aria-label="PhoneSync: Download">Download</a><a class="btn gh" href="https://github.com/simfeo/PhoneSync" aria-label="PhoneSync on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Windows, and Android 10 or newer for the Wi-Fi app.</p>
-      <img class="art" src="assets/img/icon-phonesync.svg" alt="" width="180" height="180" loading="lazy">
     </div>
-  </section>
-  <section id="photo-viewer" class="field viewer">
+    <div class="duo">
+      <img src="assets/img/phonesync-windows.webp" alt="PhoneSync on Windows with a phone connected over Wi-Fi" width="1350" height="856" loading="lazy">
+      <img src="assets/img/phonesync-phone.webp" alt="PhoneSync on Android, connected to a PC and ready to sync" width="640" height="1428" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="photo-viewer" class="field viewer">
+  <div class="wrap split">
     <div class="copy">
       <h2>MobilePhotoViewer</h2>
-      <p>A desktop photo browser that plays the video inside motion photos and opens 360&deg; panoramas as a sphere you can look around in. Reads HEIC too. <a href="mobile-photo-viewer.html">More about MobilePhotoViewer</a></p>
+      <p>A desktop photo browser that plays the video inside motion photos and opens 360&deg; panoramas as a sphere you can look around in. Reads HEIC too. <a href="mobile-photo-viewer.html" aria-label="More about MobilePhotoViewer">More...</a></p>
       <p class="actions"><a class="btn" href="https://github.com/simfeo/MobilePhotoViewer/releases/latest" aria-label="MobilePhotoViewer: Download">Download</a><a class="btn gh" href="https://github.com/simfeo/MobilePhotoViewer" aria-label="MobilePhotoViewer on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
       <p class="note">Compatibility: Windows, macOS and Linux.</p>
     </div>
-    <img class="art" src="assets/img/icon-photoviewer.webp" alt="" width="640" height="640" loading="lazy">
-  </section>
-</div>
+    <img class="window" src="assets/img/photoviewer-folder.webp" alt="MobilePhotoViewer with a folder tree, a preview and photo thumbnails" width="1200" height="948" loading="lazy">
+  </div>
+</section>
 
 <section class="field dev">
   <div class="wrap">
@@ -240,24 +258,27 @@
     <article id="hardware-monitor" class="lead-tool">
       <div>
         <h3>HardwareMonitorCpp</h3>
-        <p>Temperatures, clocks, load and power as one flat list of readings. A C++17 library with no third-party dependencies, plus a terminal monitor and a web dashboard, for Windows, macOS and Linux. <a href="hardware-monitor-cpp.html">More about HardwareMonitorCpp</a></p>
+        <p>Temperatures, clocks, load and power as one flat list of readings. A C++17 library with no third-party dependencies, plus a terminal monitor and a web dashboard, for Windows, macOS and Linux. <a href="hardware-monitor-cpp.html" aria-label="More about HardwareMonitorCpp">More...</a></p>
         <p class="actions"><a class="btn gh" href="https://github.com/simfeo/HardwareMonitorCpp" aria-label="HardwareMonitorCpp on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
-      <p class="note">Compatibility: C++17 on Windows, macOS and Linux. Free for noncommercial use, commercial license available.</p>
+        <p class="note">Compatibility: C++17 on Windows, macOS and Linux. Free for noncommercial use, commercial license available.</p>
       </div>
       <img src="assets/img/hardwaremonitor.webp" alt="Terminal monitor listing CPU, GPU, memory, disk and network readings" width="1400" height="642" loading="lazy">
     </article>
-    <div class="tools">
-      <article id="cpp-playground">
+    <article id="cpp-playground" class="lead-tool">
+      <div>
         <h3>C++ Playground</h3>
-        <p>Clang, the linker and libc++ compiled to WebAssembly, so your code builds and runs entirely in the browser. Host it yourself or try it now. <a href="cpp-playground.html">More about C++ Playground</a></p>
+        <p>Clang, the linker and libc++ compiled to WebAssembly, so your code builds and runs entirely in the browser. Host it yourself or try it now. <a href="cpp-playground.html" aria-label="More about C++ Playground">More...</a></p>
         <p class="actions"><a class="btn" href="https://cpp-playground-self-hosted.vercel.app" aria-label="C++ Playground: Try it">Try it</a><a class="btn gh" href="https://github.com/simfeo/CppPlaygroundSelfHosted" aria-label="C++ Playground on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
-      <p class="note">Compatibility: Chrome 95, Firefox 131, Safari 18.4 or newer.</p>
-      </article>
+        <p class="note">Compatibility: Chrome 95, Firefox 131, Safari 18.4 or newer.</p>
+      </div>
+      <img src="assets/img/playground-browser.webp" alt="C++ Playground open in a browser, with a two-file project in the editor" width="1600" height="889" loading="lazy">
+    </article>
+    <div class="tools">
       <article id="argument-parser">
         <h3>FancyArgumentParser</h3>
-        <p>A command-line argument parser in a single C++ header, in the style of Python's argparse. Works from C++11 to C++23. <a href="fancy-argument-parser.html">More about FancyArgumentParser</a></p>
+        <p>A command-line argument parser in a single C++ header, in the style of Python's argparse. Works from C++11 to C++23. <a href="fancy-argument-parser.html" aria-label="More about FancyArgumentParser">More...</a></p>
         <p class="actions"><a class="btn gh" href="https://github.com/simfeo/FancyArgumentParser" aria-label="FancyArgumentParser on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></p>
-      <p class="note">Compatibility: C++11 or newer on Windows, macOS and Linux.</p>
+        <p class="note">Compatibility: C++11 or newer on Windows, macOS and Linux.</p>
       </article>
     </div>
   </div>

@@ -11,6 +11,7 @@
 <meta property="og:description" content="An unofficial CoolReader build that works on current Android. Books are visible again on Android 11 and later, sorting is fixed, and the APK is free.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://simfeo.github.io/coolreader.html">
+<meta property="og:image" content="https://simfeo.github.io/assets/img/coolreader-library.webp">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
@@ -46,7 +47,11 @@
      "https://play.google.com/store/apps/developer?id=idimus"
     ]
    },
-   "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+   "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+   "screenshot": [
+    "https://simfeo.github.io/assets/img/coolreader-library.webp",
+    "https://simfeo.github.io/assets/img/coolreader-page.webp"
+   ]
   },
   {
    "@type": "BreadcrumbList",
@@ -128,7 +133,7 @@
       <div class="prose"><h2>What is CoolReader?</h2><p>CoolReader is an open source e-book reader by Vadim Lopatin. This is an unofficial fork that rebuilds it for current Android versions and fixes what newer systems broke.</p><p>It opens EPUB, FB2, FB3, MOBI, DOCX, RTF, ODT, CHM, HTML and plain text files.</p></div>
       <dl class="facts"><div><dt>Platform</dt><dd>Android 5 or newer</dd></div><div><dt>Price</dt><dd>Free</dd></div><div><dt>Formats</dt><dd>EPUB, FB2, FB3, MOBI, DOCX, RTF, ODT, CHM, HTML, TXT</dd></div><div><dt>Original author</dt><dd>Vadim Lopatin</dd></div><div><dt>License</dt><dd>GPL-2.0</dd></div></dl>
     </section>
-    
+    <div class="gallery g2"><img src="assets/img/coolreader-library.webp" alt="Book list with authors, titles and covers" width="640" height="1280" loading="lazy"><img src="assets/img/coolreader-page.webp" alt="A page of Alice&#x27;s Adventures in Wonderland" width="640" height="1280" loading="lazy"></div>
     <section class="prose"><h2>Why this fork exists</h2><p>CoolReader is no longer on Google Play, and Android kept changing. From Android 11 the system hides EPUB and FB2 files from apps that use the old storage permission, so an old build shows an empty library.</p><p>This fork updates the app instead of replacing it. It keeps the reader people already know and repairs storage access, sorting and the screen layout.</p></section>
     <section><h2>What it does</h2><div class="features"><div><h3>Fixed for new Android</h3><ul><li>Books are visible again on Android 11 and later</li><li>No empty white bar at the top of the screen</li><li>Text no longer slides under the status bar and navigation buttons on Android 15 and later</li></ul></div><div><h3>Better file browser</h3><ul><li>Sort by file name, author, title or date, and the choice is remembered</li><li>File dates are shown correctly</li></ul></div><div><h3>Updated inside</h3><ul><li>Targets Android 16</li><li>Current versions of the font and text libraries, including FreeType and HarfBuzz</li></ul></div></div></section>
     <section class="choice">

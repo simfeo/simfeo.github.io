@@ -11,6 +11,7 @@
 <meta property="og:description" content="PhoneSync copies only new photos and videos from an Android phone to dated folders on a Windows PC, over USB or Wi-Fi. No cloud, free for personal use.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://simfeo.github.io/phonesync.html">
+<meta property="og:image" content="https://simfeo.github.io/assets/img/phonesync-phone.webp">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
@@ -42,7 +43,11 @@
    },
    "sameAs": "https://github.com/simfeo/PhoneSync",
    "downloadUrl": "https://github.com/simfeo/PhoneSync/releases/latest",
-   "license": "https://polyformproject.org/licenses/noncommercial/1.0.0/"
+   "license": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "screenshot": [
+    "https://simfeo.github.io/assets/img/phonesync-phone.webp",
+    "https://simfeo.github.io/assets/img/phonesync-windows.webp"
+   ]
   },
   {
    "@type": "BreadcrumbList",
@@ -124,7 +129,7 @@
       <div class="prose"><h2>What is PhoneSync?</h2><p>PhoneSync compares the camera folder on your Android phone with the photo archive on your Windows PC and copies what is missing. Each sync goes into a folder named by date, and each phone has its own place in the archive.</p><p>Files go straight from the phone to your computer. No cloud service is involved.</p></div>
       <dl class="facts"><div><dt>Platform</dt><dd>Windows, plus an Android 10+ companion app</dd></div><div><dt>Price</dt><dd>Free for noncommercial use</dd></div><div><dt>Connection</dt><dd>USB (MTP) or Wi-Fi</dd></div><div><dt>Cloud</dt><dd>None</dd></div><div><dt>Languages</dt><dd>English, German, Spanish, French, Italian, Japanese, Korean, Portuguese, Ukrainian and Chinese</dd></div><div><dt>License</dt><dd>PolyForm Noncommercial 1.0.0</dd></div></dl>
     </section>
-    
+    <div class="gallery g1"><img src="assets/img/phonesync-phone.webp" alt="PhoneSync on Android, connected to a PC and ready to sync" width="640" height="1428" loading="lazy"></div><img class="wide-shot" src="assets/img/phonesync-windows.webp" alt="PhoneSync on Windows with a phone connected over Wi-Fi" width="1350" height="856" loading="lazy">
     <section class="prose"><h2>Why not just copy the folder?</h2><p>Copying by hand means remembering where you stopped last time. Copy too much and you get duplicates; copy too little and you lose photos. Sync tools often bring back the pictures you deleted on purpose.</p><p>PhoneSync works in the spirit of the old Windows Mobile ActiveSync: connect, see how many files are new, press one button. Photos you removed from the archive stay removed.</p></section>
     <section><h2>What it does</h2><div class="features"><div><h3>Knows what is new</h3><ul><li>A file is new only if its name is nowhere in that phone's archive</li><li>A date cutoff keeps deleted photos from coming back, and you can turn it off</li></ul></div><div><h3>USB or Wi-Fi</h3><ul><li>Plug in a phone and PhoneSync scans it automatically</li><li>The Android companion app syncs over Wi-Fi after a one-time pairing code</li><li>It also works over a VPN into your home network</li></ul></div><div><h3>Quiet by default</h3><ul><li>Nothing runs in the background unless you ask for it</li><li>Optional automatic sync about every 15 minutes, on Wi-Fi only</li></ul></div><div><h3>Command line</h3><ul><li>Dry runs, a chosen device and a chosen folder date, ready for scripts</li></ul></div></div></section>
     <section class="choice">

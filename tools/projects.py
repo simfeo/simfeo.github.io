@@ -243,6 +243,11 @@ PROJECTS = [
         "button": ("Google Play", PLAY + "sim.horologium.app"),
         "repo": GH + "Horologium",
         "icon": "icon-horologium.webp",
+        "shots": [
+            ("horologium-sun.webp", 640, 1138, "Sunrise, sunset and day length for London"),
+            ("horologium-compass.webp", 640, 1138, "Compass with azimuth and air pressure"),
+            ("horologium-zodiac.webp", 640, 1138, "Zodiac signs with their date ranges"),
+        ],
         "about": [
             "Horologium shows when the sun rises and sets, what the Moon is doing and where you are in the year. It calculates everything on the phone, for any place on Earth.",
             "There are no ads, no account and no internet connection involved.",
@@ -307,6 +312,10 @@ PROJECTS = [
         "repo": GH + "coolreader",
         "icon": "icon-coolreader.webp",
         "icon_class": "bare",
+        "shots": [
+            ("coolreader-library.webp", 640, 1280, "Book list with authors, titles and covers"),
+            ("coolreader-page.webp", 640, 1280, "A page of Alice's Adventures in Wonderland"),
+        ],
         "about": [
             "CoolReader is an open source e-book reader by Vadim Lopatin. This is an unofficial fork that rebuilds it for current Android versions and fixes what newer systems broke.",
             "It opens EPUB, FB2, FB3, MOBI, DOCX, RTF, ODT, CHM, HTML and plain text files.",
@@ -368,6 +377,10 @@ PROJECTS = [
         "button": ("Download", GH + "PhoneSync/releases/latest"),
         "repo": GH + "PhoneSync",
         "icon": "icon-phonesync.svg",
+        "shots": [
+            ("phonesync-phone.webp", 640, 1428, "PhoneSync on Android, connected to a PC and ready to sync"),
+        ],
+        "wide": ("phonesync-windows.webp", 1350, 856, "PhoneSync on Windows with a phone connected over Wi-Fi"),
         "about": [
             "PhoneSync compares the camera folder on your Android phone with the photo archive on your Windows PC and copies what is missing. Each sync goes into a folder named by date, and each phone has its own place in the archive.",
             "Files go straight from the phone to your computer. No cloud service is involved.",
@@ -435,6 +448,7 @@ PROJECTS = [
         "repo": GH + "MobilePhotoViewer",
         "icon": "icon-photoviewer.webp",
         "icon_class": "white",
+        "wide": ("photoviewer-photo.webp", 1600, 910, "A photo opened in MobilePhotoViewer next to the folder tree"),
         "about": [
             "MobilePhotoViewer is a desktop photo browser with a folder tree, thumbnails and a metadata panel. On top of that, it understands the special formats phones produce.",
             "It plays the video clip inside a motion photo, opens HEIC files and shows 360&deg; panoramas as a sphere you can look around in.",
