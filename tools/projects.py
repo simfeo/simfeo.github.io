@@ -14,6 +14,7 @@ TEN_LANGUAGES = (
 PROJECTS = [
     {
         "slug": "7ui",
+        "compatibility": "Android 10 or newer",
         "name": "7UI",
         "theme": "sevenui",
         "kind": "app",
@@ -22,7 +23,7 @@ PROJECTS = [
         "title": "7UI: free gesture launcher for Android, no ads",
         "description": "7UI is a free Android home screen launcher with gestures, paged apps, folders, widgets and a side panel. No ads, no tracking, no internet access.",
         "tagline": "A home screen launcher for people who like their phone tidy and fast to move around.",
-        "button": ("Get 7UI on Google Play", PLAY + "com.idimus.sevenui"),
+        "button": ("Google Play", PLAY + "com.idimus.sevenui"),
         "repo": GH + "7UI",
         "icon": "icon-7ui.webp",
         "shots": [
@@ -86,6 +87,7 @@ PROJECTS = [
     },
     {
         "slug": "sim-music",
+        "compatibility": "Android 10 or newer",
         "name": "Sim Music",
         "theme": "music",
         "kind": "app",
@@ -94,7 +96,7 @@ PROJECTS = [
         "title": "Sim Music: offline folder music player for Android",
         "description": "Sim Music is a free offline music player for Android that plays your music by folders. Playlists, widget and Android Auto, with no ads and no tracking.",
         "tagline": "A player for the songs already on your phone, built around the folders you keep them in.",
-        "button": ("Get Sim Music on Google Play", PLAY + "com.idimus.simmusic"),
+        "button": ("Google Play", PLAY + "com.idimus.simmusic"),
         "repo": GH + "SimMusic",
         "icon": "icon-simmusic.webp",
         "shots": [
@@ -158,6 +160,7 @@ PROJECTS = [
     },
     {
         "slug": "7mixer",
+        "compatibility": "Android 10 or newer",
         "name": "7Mixer",
         "theme": "mixer",
         "kind": "app",
@@ -166,7 +169,7 @@ PROJECTS = [
         "title": "7Mixer: per-app volume for Pixel and Android Auto",
         "description": "7Mixer gives Pixels and other Android phones a volume slider per app, without root. Turn music down and keep navigation loud, even in Android Auto.",
         "tagline": "Per-app volume for Android phones that have no mixer of their own, such as Pixels.",
-        "button": ("Download the 7Mixer APK", GH + "7Mixer/releases/latest"),
+        "button": ("Download APK", GH + "7Mixer/releases/latest"),
         "repo": GH + "7Mixer",
         "icon": "icon-7mixer.svg",
         "shots": [
@@ -228,6 +231,7 @@ PROJECTS = [
     },
     {
         "slug": "horologium",
+        "compatibility": "Android 9 or newer",
         "name": "Horologium",
         "theme": "horologium",
         "kind": "app",
@@ -236,7 +240,7 @@ PROJECTS = [
         "title": "Horologium: offline sunrise, sunset and Moon phase app",
         "description": "Horologium is a free offline Android app for sunrise, sunset, Moon phases, calendar and compass anywhere on Earth. No ads, no account, 24 languages.",
         "tagline": "Sun, Moon and calendar in one simple app that works fully offline.",
-        "button": ("Get Horologium on Google Play", PLAY + "sim.horologium.app"),
+        "button": ("Google Play", PLAY + "sim.horologium.app"),
         "repo": GH + "Horologium",
         "icon": "icon-horologium.webp",
         "about": [
@@ -290,6 +294,7 @@ PROJECTS = [
     },
     {
         "slug": "coolreader",
+        "compatibility": "Android 5 or newer",
         "name": "CoolReader",
         "theme": "reader",
         "kind": "app",
@@ -298,7 +303,7 @@ PROJECTS = [
         "title": "CoolReader APK for modern Android: EPUB and FB2 reader",
         "description": "An unofficial CoolReader build that works on current Android. Books are visible again on Android 11 and later, sorting is fixed, and the APK is free.",
         "tagline": "The classic open source e-book reader, rebuilt so it works on current Android.",
-        "button": ("Download the CoolReader APK", GH + "coolreader/releases/latest"),
+        "button": ("Download APK", GH + "coolreader/releases/latest"),
         "repo": GH + "coolreader",
         "icon": "icon-coolreader.webp",
         "icon_class": "bare",
@@ -351,6 +356,7 @@ PROJECTS = [
     },
     {
         "slug": "phonesync",
+        "compatibility": "Windows, and Android 10 or newer for the Wi-Fi app",
         "name": "PhoneSync",
         "theme": "sync",
         "kind": "app",
@@ -359,7 +365,7 @@ PROJECTS = [
         "title": "PhoneSync: copy new Android photos to a Windows PC",
         "description": "PhoneSync copies only new photos and videos from an Android phone to dated folders on a Windows PC, over USB or Wi-Fi. No cloud, free for personal use.",
         "tagline": "Only the new photos, into a dated folder on your PC, over USB or Wi-Fi.",
-        "button": ("Download PhoneSync", GH + "PhoneSync/releases/latest"),
+        "button": ("Download", GH + "PhoneSync/releases/latest"),
         "repo": GH + "PhoneSync",
         "icon": "icon-phonesync.svg",
         "about": [
@@ -416,6 +422,7 @@ PROJECTS = [
     },
     {
         "slug": "mobile-photo-viewer",
+        "compatibility": "Windows, macOS and Linux",
         "name": "MobilePhotoViewer",
         "theme": "viewer",
         "kind": "app",
@@ -424,7 +431,7 @@ PROJECTS = [
         "title": "MobilePhotoViewer: motion photo and HEIC viewer for PC",
         "description": "View motion photos, HEIC files and 360 degree panoramas from your phone on Windows, macOS and Linux. Play the hidden video clip or save it as a file.",
         "tagline": "See on your computer what your phone really saved: motion photos, HEIC and 360&deg; panoramas.",
-        "button": ("Download MobilePhotoViewer", GH + "MobilePhotoViewer/releases/latest"),
+        "button": ("Download", GH + "MobilePhotoViewer/releases/latest"),
         "repo": GH + "MobilePhotoViewer",
         "icon": "icon-photoviewer.webp",
         "icon_class": "white",
@@ -481,6 +488,7 @@ PROJECTS = [
     },
     {
         "slug": "hardware-monitor-cpp",
+        "compatibility": "C++17 on Windows, macOS and Linux",
         "name": "HardwareMonitorCpp",
         "theme": "hw",
         "kind": "code",
@@ -488,7 +496,7 @@ PROJECTS = [
         "title": "HardwareMonitorCpp: C++ hardware monitoring library",
         "description": "A C++17 library for CPU, GPU, RAM, disk, network and battery sensors on Windows, macOS and Linux. No third-party dependencies, flat data model.",
         "tagline": "Every sensor on the machine as one flat list of readings.",
-        "button": ("View HardwareMonitorCpp on GitHub", GH + "HardwareMonitorCpp"),
+        "button": ("GitHub", GH + "HardwareMonitorCpp"),
         "repo": GH + "HardwareMonitorCpp",
         "tile": ("hw", "t-hw"),
         "wide": ("hardwaremonitor.webp", 1400, 642, "Terminal monitor listing CPU, GPU, memory, disk and network readings"),
@@ -553,6 +561,7 @@ for (const Reading&amp; r : s.forQuantity(Quantity::Temperature))
     },
     {
         "slug": "cpp-playground",
+        "compatibility": "Chrome 95, Firefox 131, Safari 18.4 or newer",
         "name": "C++ Playground",
         "theme": "cpp",
         "kind": "web",
@@ -561,7 +570,7 @@ for (const Reading&amp; r : s.forQuantity(Quantity::Temperature))
         "title": "C++ Playground: Clang compiler running in your browser",
         "description": "A self-hosted C++ playground where Clang runs entirely in the browser through WebAssembly. Threads, exceptions and a debugger, with no server compiler.",
         "tagline": "A complete C++ toolchain that compiles, links and runs your code inside the browser.",
-        "button": ("Try the playground", "https://cpp-playground-self-hosted.vercel.app"),
+        "button": ("Try it", "https://cpp-playground-self-hosted.vercel.app"),
         "repo": GH + "CppPlaygroundSelfHosted",
         "icon": "icon-playground.svg",
         "wide": ("playground.webp", 1600, 826, "C++ Playground with a multi-file project, the editor and the compiler output"),
@@ -619,6 +628,7 @@ for (const Reading&amp; r : s.forQuantity(Quantity::Temperature))
     },
     {
         "slug": "fancy-argument-parser",
+        "compatibility": "C++11 or newer on Windows, macOS and Linux",
         "name": "FancyArgumentParser",
         "theme": "arg",
         "kind": "code",
@@ -626,7 +636,7 @@ for (const Reading&amp; r : s.forQuantity(Quantity::Temperature))
         "title": "FancyArgumentParser: single-header C++ argument parser",
         "description": "A single-header C++ command-line argument parser in the style of Python argparse. Typed values, validation, auto-generated help, C++11 to C++23, MIT.",
         "tagline": "Python's argparse, at home in a single C++ header.",
-        "button": ("View FancyArgumentParser on GitHub", GH + "FancyArgumentParser"),
+        "button": ("GitHub", GH + "FancyArgumentParser"),
         "repo": GH + "FancyArgumentParser",
         "tile": ("--", "t-arg"),
         "about": [
